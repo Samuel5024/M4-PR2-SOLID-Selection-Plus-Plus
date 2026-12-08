@@ -72,10 +72,10 @@
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="SWEA" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3MADR8mcvOdYI08YPbYWlu6PTb6" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -92,14 +92,15 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main"
+    "git-widget-placeholder": "main",
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.0.44f1\Editor\Unity.exe" />
-      <option name="PROGRAM_PARAMETERS" value="-projectPath C:\Users\samfu\Documents\GitHub\M4-PR2-SOLID-Selection-Plus-Plus\InallibleCode_Tooling -debugCodeOptimization" />
-      <option name="WORKING_DIRECTORY" value="C:\Users\samfu\Documents\GitHub\M4-PR2-SOLID-Selection-Plus-Plus\InallibleCode_Tooling" />
+      <option name="PROGRAM_PARAMETERS" value="-projectPath C:\Users\fuhrmas1\Documents\GitHub\M4-PR2-SOLID-Selection-Plus-Plus\InallibleCode_Tooling -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\fuhrmas1\Documents\GitHub\M4-PR2-SOLID-Selection-Plus-Plus\InallibleCode_Tooling" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="ENV_FILE_PATHS" value="" />
       <option name="REDIRECT_INPUT_PATH" value="" />
@@ -108,8 +109,8 @@
     </configuration>
     <configuration name="Unit Tests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.0.44f1\Editor\Unity.exe" />
-      <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath C:\Users\samfu\Documents\GitHub\M4-PR2-SOLID-Selection-Plus-Plus\InallibleCode_Tooling -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
-      <option name="WORKING_DIRECTORY" value="C:\Users\samfu\Documents\GitHub\M4-PR2-SOLID-Selection-Plus-Plus\InallibleCode_Tooling" />
+      <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath C:\Users\fuhrmas1\Documents\GitHub\M4-PR2-SOLID-Selection-Plus-Plus\InallibleCode_Tooling -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\fuhrmas1\Documents\GitHub\M4-PR2-SOLID-Selection-Plus-Plus\InallibleCode_Tooling" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="ENV_FILE_PATHS" value="" />
       <option name="REDIRECT_INPUT_PATH" value="" />
